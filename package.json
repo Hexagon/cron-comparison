@@ -9,28 +9,28 @@
     "benchmark": "node --no-warnings src/benchmark.js",
     "update-readme": "(cp README.template README.md || copy README.template README.md) && npm run benchmark >> README.md",
     "test": "node src/test.js",
-    "prepare": "husky install"
+    "prepare": "husky"
   },
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "benchmark": "^2.1.4",
-    "cron": "3.1.0",
-    "croner": "7.0.2",
+    "benchmark": "2.1.4",
+    "cron": "4.4.2",
+    "croner": "11.0.1",
     "cronosjs": "1.7.1",
-    "node-cron": "3.0.2",
-    "node-schedule": "2.1.1"
+    "node-cron": "4.6.0",
+    "node-schedule": "2.1.2"
   },
   "devDependencies": {
-    "@insurgentlab/conventional-changelog-preset": "7.0.0",
-    "@semantic-release/changelog": "6.0.3",
-    "@semantic-release/commit-analyzer": "11.0.0",
-    "@semantic-release/exec": "6.0.3",
-    "@semantic-release/git": "10.0.1",
-    "husky": "8.0.3",
-    "lint-staged": "14.0.1",
-    "prettier": "3.0.3",
-    "semantic-release": "22.0.5"
+    "@insurgent/conventional-changelog-preset": "10.0.0",
+    "@semantic-release/changelog": "7.0.0",
+    "@semantic-release/commit-analyzer": "13.0.1",
+    "@semantic-release/exec": "7.1.0",
+    "@semantic-release/git": "11.0.1",
+    "husky": "9.1.7",
+    "lint-staged": "17.6.3",
+    "prettier": "3.10.1",
+    "semantic-release": "26.0.1"
   },
   "lint-staged": {
     "**/*": "prettier --write --ignore-unknown"

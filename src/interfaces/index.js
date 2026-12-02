@@ -1,4 +1,4 @@
-import PackageJSON from "../../package.json" assert { type: "json" };
+import PackageJSON from "../../package.json" with { type: "json" };
 
 import Cron from "./cron.js";
 import Croner from "./croner.js";
